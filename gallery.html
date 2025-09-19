@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clicker Girl</title>
+    <link rel="stylesheet" href="gallery.css?v=20250918">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div id="gallery-container">
+        <div id="gallery-header">
+            <h1>Clicker Girl</h1>
+            <div id="gallery-stats">
+                <span id="unlocked-count">0</span> / <span id="total-count">10</span> アンロック
+            </div>
+        </div>
+        
+        <div id="gallery-grid">
+            <!-- ギャラリー画像がここに動的に追加されます -->
+        </div>
+        
+        <div id="image-modal" class="modal hidden">
+            <div class="modal-content">
+                <span class="close">&times;</span>
+                <button id="fullscreen-btn" class="fullscreen-button" onclick="toggleFullscreen(); return false;">⛶ フルスクリーン</button>
+                <img id="modal-image" src="" alt="Large Image">
+                <div id="image-info">
+                    <h3 id="image-title"></h3>
+                    <p id="image-description"></p>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <script src="gallery.js?v=20250918"></script>
+</body>
+</html>
